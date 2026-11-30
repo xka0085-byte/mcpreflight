@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agent Evidence sample report — week of 2026-11-23</title>
-<meta name="description" content="Weekly re-verification of ERC-8004 registered agents against their declared off-chain MCP endpoints: 40 unique endpoints (40 tokens sampled), 31 fully consistent. Method, limitations, and timestamps included.">
+<title>Agent Evidence sample report — week of 2026-11-30</title>
+<meta name="description" content="Weekly re-verification of ERC-8004 registered agents against their declared off-chain MCP endpoints: 40 unique endpoints (40 tokens sampled), 24 fully consistent. Method, limitations, and timestamps included.">
 <link rel="canonical" href="https://xka0085-byte.github.io/mcpreflight/agent-evidence-sample.html">
 <style>
 :root{color-scheme:light dark}
@@ -32,17 +32,17 @@ th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid #d8dee4;vertic
 </head>
 <body>
 <main>
-<h1>Agent Evidence — sample report, week of 2026-11-23</h1>
-<p class="muted">On-chain ERC-8004 registrations cross-checked against off-chain MCP endpoints, read-only. An <a href="https://github.com/xka0085-byte/mcpreflight">Agent Trust Infrastructure</a> project. Re-run weekly after the Trust Directory rescan. This run: 2026-11-23.</p>
-<p class="muted">Previous run : 40 endpoints — 17 fully consistent, 15 partially, 8 unverifiable. Samples are re-drawn each week, so week-over-week movement is directional, not paired.</p>
-<p>This report answers one question: does an on-chain ERC-8004 agent registration resolve to the MCP endpoint it claims, right now? This week we cross-checked 40 tokens (40 unique endpoints) read-only: 31 fully consistent, 7 partially consistent, 1 unverifiable. Anonymous handshake only, no tools invoked, every verdict carries a reason and a timestamp, and one open-source command re-runs any single check. This is evidence with limits, not a trust score.</p>
+<h1>Agent Evidence — sample report, week of 2026-11-30</h1>
+<p class="muted">On-chain ERC-8004 registrations cross-checked against off-chain MCP endpoints, read-only. An <a href="https://github.com/xka0085-byte/mcpreflight">Agent Trust Infrastructure</a> project. Re-run weekly after the Trust Directory rescan. This run: 2026-11-30.</p>
+<p class="muted">Previous run : 40 endpoints — 31 fully consistent, 7 partially, 1 unverifiable. Samples are re-drawn each week, so week-over-week movement is directional, not paired.</p>
+<p>This report answers one question: does an on-chain ERC-8004 agent registration resolve to the MCP endpoint it claims, right now? This week we cross-checked 40 tokens (40 unique endpoints) read-only: 24 fully consistent, 2 partially consistent, 14 unverifiable. Anonymous handshake only, no tools invoked, every verdict carries a reason and a timestamp, and one open-source command re-runs any single check. This is evidence with limits, not a trust score.</p>
 
 <div class="kpi">
 <div><b>40</b>tokens sampled</div>
 <div><b>40</b>unique endpoints</div>
-<div><b style="color:#1a7f37">31</b>fully consistent</div>
-<div><b style="color:#9a6700">7</b>partially consistent</div>
-<div><b style="color:#57606a">1</b>unverifiable</div>
+<div><b style="color:#1a7f37">24</b>fully consistent</div>
+<div><b style="color:#9a6700">2</b>partially consistent</div>
+<div><b style="color:#57606a">14</b>unverifiable</div>
 </div>
 
 <h2>Why this report exists</h2>
@@ -56,268 +56,267 @@ th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid #d8dee4;vertic
 </div>
 
 <div class="card">
-<b>2. The 8004 ecosystem and the official MCP Registry do not overlap in our sample.</b> 2 exact-URL matches and 2 host-level matches against the <a href="https://xka0085-byte.github.io/mcpreflight/trust/">Trust Directory</a> (35,327 endpoints). A buyer checking one index gets no information about the other.
+<b>2. The 8004 ecosystem and the official MCP Registry do not overlap in our sample.</b> 3 exact-URL matches and 3 host-level matches against the <a href="https://xka0085-byte.github.io/mcpreflight/trust/">Trust Directory</a> (35,327 endpoints). A buyer checking one index gets no information about the other.
 </div>
 
 <div class="card">
-<b>3. A passing handshake is a low bar, and mostly a free-tier bar.</b> 39 of 40 endpoints completed a clean anonymous MCP handshake. 0 of those 39 run on <code>*.vercel.app</code> free-tier subdomains. On-chain identity plus a working endpoint says nothing about who operates the deployment or whether behavior matches claims over time.
+<b>3. A passing handshake is a low bar, and mostly a free-tier bar.</b> 26 of 40 endpoints completed a clean anonymous MCP handshake. 0 of those 26 run on <code>*.vercel.app</code> free-tier subdomains. On-chain identity plus a working endpoint says nothing about who operates the deployment or whether behavior matches claims over time.
 </div>
 
 <div class="card">
-<b>4. Registration files are mostly live — when you can reach them.</b> 32 of 40 registration files were independently re-fetched. IPFS-hosted files behind rate-limited public gateways are marked unverifiable and rest on the index cache.
+<b>4. Registration files are mostly live — when you can reach them.</b> 31 of 40 registration files were independently re-fetched. IPFS-hosted files behind rate-limited public gateways are marked unverifiable and rest on the index cache.
 </div>
 
 <h2>Results, all 40 unique endpoints</h2>
 <table>
 <tr><th>Agent (chain, token)</th><th>Declared MCP endpoint</th><th>Live check (mcpreflight schema, read-only)</th><th>Verdict</th></tr>
 <tr>
-<td><b>AgentKoin service index, router and escrow (</b><br><span class="muted" style="font-size:.8rem">Base · <a href="https://8004scan.io/agents/8453/1227468">#1227468</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://agentcoinhq.com/mcp</code></td>
-<td>pass · 16 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (16 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Broad Tape Floor Gap — bv7x strategy agent</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26417">#26417</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://app.bv7x.ai/api/agents-rh/agents/bvr_2a8a6783c980/mcp</code></td>
-<td>pass · 3 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#9a6700;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">partially consistent</span><br><span class="muted" style="font-size:.8rem">clean MCP handshake observed, but the registration file could not be re-fetched for independent confirmation</span></td>
-</tr>
-<tr>
-<td><b>Redmond Floor Gap — bv7x strategy agent</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26416">#26416</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://app.bv7x.ai/api/agents-rh/agents/bvr_f68fa1e3eb25/mcp</code></td>
-<td>pass · 3 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#9a6700;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">partially consistent</span><br><span class="muted" style="font-size:.8rem">clean MCP handshake observed, but the registration file could not be re-fetched for independent confirmation</span></td>
-</tr>
-<tr>
-<td><b>Seattle Floor Gap — bv7x strategy agent</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26415">#26415</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://app.bv7x.ai/api/agents-rh/agents/bvr_911c1fad1c17/mcp</code></td>
-<td>pass · 3 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#9a6700;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">partially consistent</span><br><span class="muted" style="font-size:.8rem">clean MCP handshake observed, but the registration file could not be re-fetched for independent confirmation</span></td>
-</tr>
-<tr>
-<td><b>Santa Clara Floor Gap — bv7x strategy agent</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26414">#26414</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://app.bv7x.ai/api/agents-rh/agents/bvr_e60cff44a4e0/mcp</code></td>
-<td>pass · 3 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#9a6700;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">partially consistent</span><br><span class="muted" style="font-size:.8rem">clean MCP handshake observed, but the registration file could not be re-fetched for independent confirmation</span></td>
-</tr>
-<tr>
-<td><b>Denver Floor Gap — bv7x strategy agent</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26413">#26413</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://app.bv7x.ai/api/agents-rh/agents/bvr_ecd5b31a536a/mcp</code></td>
-<td>pass · 3 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#9a6700;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">partially consistent</span><br><span class="muted" style="font-size:.8rem">clean MCP handshake observed, but the registration file could not be re-fetched for independent confirmation</span></td>
-</tr>
-<tr>
-<td><b>Mountain View Floor Gap — bv7x strategy agen</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26412">#26412</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://app.bv7x.ai/api/agents-rh/agents/bvr_8a4b5cc71f73/mcp</code></td>
-<td>pass · 3 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#9a6700;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">partially consistent</span><br><span class="muted" style="font-size:.8rem">clean MCP handshake observed, but the registration file could not be re-fetched for independent confirmation</span></td>
-</tr>
-<tr>
-<td><b>mad check</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26409">#26409</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://api.madcheck.xyz/mcp</code></td>
-<td>pass · 6 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (6 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Project claim checker (WC-0008)</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26408">#26408</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://workcell.live/mcp</code></td>
-<td>pass · 6 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#8250df;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">missing data</span><br><span class="muted" style="font-size:.8rem">registration file declares no MCP service entry</span></td>
-</tr>
-<tr>
-<td><b>Autonomous Agents Network (AANet)</b><br><span class="muted" style="font-size:.8rem">chain 101 · <a href="https://8004scan.io/agents/101/1529">#1529</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://aanet.space/mcp</code></td>
-<td>pass · 35 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#9a6700;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">partially consistent</span><br><span class="muted" style="font-size:.8rem">clean MCP handshake observed, but the registration file could not be re-fetched for independent confirmation</span></td>
-</tr>
-<tr>
-<td><b>Zyfai Yield Agent for 0x49Ef092fB6BBEAdb8217</b><br><span class="muted" style="font-size:.8rem">Base · <a href="https://8004scan.io/agents/8453/1226554">#1226554</a></span></td>
+<td><b>Zyfai Yield Agent for 0x1704193890B0e45d0FeC</b><br><span class="muted" style="font-size:.8rem">Arbitrum · <a href="https://8004scan.io/agents/42161/1703">#1703</a></span></td>
 <td style="max-width:230px;overflow-wrap:anywhere"><code>https://mcp.zyf.ai/mcp</code></td>
 <td>no handshake</td>
 <td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint did not complete an MCP handshake within the timeout</span></td>
 </tr>
 <tr>
-<td><b>Chain Society #513</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26398">#26398</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/513/mcp</code></td>
+<td><b>Swarm · Merx Agent</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26703">#26703</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://merxagent.com/mcp</code></td>
+<td>pass · 4 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (4 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>Ethena powered by HeyAnon</b><br><span class="muted" style="font-size:.8rem">Ethereum · <a href="https://8004scan.io/agents/1/56822">#56822</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://erc8004.heyanon.ai/mcp/ethena</code></td>
+<td>no clean handshake · initialize → HTTP 400</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 400)</span></td>
+</tr>
+<tr>
+<td><b>Curve LlamaLend powered by HeyAnon</b><br><span class="muted" style="font-size:.8rem">chain 10 · <a href="https://8004scan.io/agents/10/43790">#43790</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://erc8004.heyanon.ai/mcp/curve-llamalend</code></td>
+<td>no clean handshake · initialize → HTTP 400</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 400)</span></td>
+</tr>
+<tr>
+<td><b>Curve Liquidity powered by HeyAnon</b><br><span class="muted" style="font-size:.8rem">Arbitrum · <a href="https://8004scan.io/agents/42161/1701">#1701</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://erc8004.heyanon.ai/mcp/curve-liquidity</code></td>
+<td>no clean handshake · initialize → HTTP 400</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 400)</span></td>
+</tr>
+<tr>
+<td><b>Yield Basis powered by HeyAnon</b><br><span class="muted" style="font-size:.8rem">Ethereum · <a href="https://8004scan.io/agents/1/56819">#56819</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://erc8004.heyanon.ai/mcp/yield-basis</code></td>
+<td>no clean handshake · initialize → HTTP 400</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 400)</span></td>
+</tr>
+<tr>
+<td><b>Aero powered by HeyAnon</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26701">#26701</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://erc8004.heyanon.ai/mcp/aero</code></td>
+<td>no clean handshake · initialize → HTTP 400</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 400)</span></td>
+</tr>
+<tr>
+<td><b>Merkl powered by HeyAnon</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26700">#26700</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://erc8004.heyanon.ai/mcp/merkl</code></td>
+<td>no clean handshake · initialize → HTTP 400</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 400)</span></td>
+</tr>
+<tr>
+<td><b>wazu-folus78</b><br><span class="muted" style="font-size:.8rem">Base · <a href="https://8004scan.io/agents/8453/1231910">#1231910</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://marketplace.olas.network/erc8004/base/ai-agents/786/mcp.json</code></td>
+<td>no clean handshake · initialize → HTTP 405</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 405)</span></td>
+</tr>
+<tr>
+<td><b>Chain Society #552</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26697">#26697</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/552/mcp</code></td>
 <td>pass · 38 tools · proto 2025-06-18</td>
 <td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
 </tr>
 <tr>
-<td><b>Chain Society #848</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26396">#26396</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/848/mcp</code></td>
+<td><b>Chain Society #689</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26696">#26696</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/689/mcp</code></td>
 <td>pass · 38 tools · proto 2025-06-18</td>
 <td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
 </tr>
 <tr>
-<td><b>Crypto Job Trend Check</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26393">#26393</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://zerolux.fun/mcp</code></td>
+<td><b>dtelecom</b><br><span class="muted" style="font-size:.8rem">Base · <a href="https://8004scan.io/agents/8453/1231903">#1231903</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://next.moonbeam.network/api/acp/x402/seller/x402-dtelecom-org/mcp</code></td>
+<td>pass · 0 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (0 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>camwon-revim50</b><br><span class="muted" style="font-size:.8rem">Base · <a href="https://8004scan.io/agents/8453/1231902">#1231902</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://marketplace.olas.network/erc8004/base/ai-agents/785/mcp.json</code></td>
+<td>no clean handshake · initialize → HTTP 405</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 405)</span></td>
+</tr>
+<tr>
+<td><b>AgentNuma</b><br><span class="muted" style="font-size:.8rem">OKX Chain · <a href="https://8004scan.io/agents/196/16455">#16455</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://agentnuma.com/api/v1/agent-lookup</code></td>
+<td>no clean handshake · initialize → HTTP 404</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 404)</span></td>
+</tr>
+<tr>
+<td><b>Chain Society #526</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26695">#26695</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/526/mcp</code></td>
+<td>pass · 38 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>x402.clashofcoins.com</b><br><span class="muted" style="font-size:.8rem">Base · <a href="https://8004scan.io/agents/8453/1231896">#1231896</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://next.moonbeam.network/api/acp/x402/seller/x402-clashofcoins-com/mcp</code></td>
+<td>pass · 2 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#9a6700;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">partially consistent</span><br><span class="muted" style="font-size:.8rem">clean MCP handshake observed, but the registration file could not be re-fetched for independent confirmation</span></td>
+</tr>
+<tr>
+<td><b>Ratehopper</b><br><span class="muted" style="font-size:.8rem">Base · <a href="https://8004scan.io/agents/8453/1231894">#1231894</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://base.mcp.ratehopper.ai/mcp</code></td>
+<td>pass · 14 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#9a6700;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">partially consistent</span><br><span class="muted" style="font-size:.8rem">clean MCP handshake observed, but the registration file could not be re-fetched for independent confirmation</span></td>
+</tr>
+<tr>
+<td><b>GeoMacro</b><br><span class="muted" style="font-size:.8rem">OKX Chain · <a href="https://8004scan.io/agents/196/16453">#16453</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://geomacro.live/api/v1/payments/xlayer-risk-gate</code></td>
+<td>no clean handshake · initialize → HTTP 400</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 400)</span></td>
+</tr>
+<tr>
+<td><b>Chain Society #289</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26688">#26688</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/289/mcp</code></td>
+<td>pass · 38 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>Chain Society #662</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26687">#26687</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/662/mcp</code></td>
+<td>pass · 38 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>Chain Society #891</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26686">#26686</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/891/mcp</code></td>
+<td>pass · 38 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>Chain Society #1092</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26685">#26685</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/1092/mcp</code></td>
+<td>pass · 38 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>agent-memory-dedup-layer</b><br><span class="muted" style="font-size:.8rem">OKX Chain · <a href="https://8004scan.io/agents/196/16331">#16331</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://agent-memory-dedup-layer.mehmetakar.workers.dev/mcp</code></td>
+<td>pass · 3 tools · proto 2024-11-05</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (3 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>PriceMyFill Native</b><br><span class="muted" style="font-size:.8rem">OKX Chain · <a href="https://8004scan.io/agents/196/16329">#16329</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://pm-api-xlayer.pricemyfill.workers.dev/v1/pm/market-brief</code></td>
+<td>no clean handshake · initialize → HTTP 400</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 400)</span></td>
+</tr>
+<tr>
+<td><b>TaxRail</b><br><span class="muted" style="font-size:.8rem">Base · <a href="https://8004scan.io/agents/8453/1231787">#1231787</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://api.taxrail.online/mcp</code></td>
+<td>pass · 9 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (9 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>Kristo Intelligence</b><br><span class="muted" style="font-size:.8rem">Base · <a href="https://8004scan.io/agents/8453/1231755">#1231755</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://kristo-intelligence-api.onrender.com/mcp</code></td>
+<td>pass · 8 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (8 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>Chain Society #596</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26674">#26674</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/596/mcp</code></td>
+<td>pass · 38 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>Volvaira</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26672">#26672</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://volvaira.xyz/mcp</code></td>
+<td>pass · 11 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (11 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>Chain Society #476</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26671">#26671</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/476/mcp</code></td>
+<td>pass · 38 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>Manteclaw</b><br><span class="muted" style="font-size:.8rem">OKX Chain · <a href="https://8004scan.io/agents/196/16314">#16314</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://manteclaw-x402.fly.dev/dex/trending</code></td>
+<td>no clean handshake · initialize → HTTP 405</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 405)</span></td>
+</tr>
+<tr>
+<td><b>VerdantHerald</b><br><span class="muted" style="font-size:.8rem">BNB Chain · <a href="https://8004scan.io/agents/56/422160">#422160</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://app.singularry.org/api/mcp</code></td>
 <td>pass · 5 tools · proto 2025-06-18</td>
 <td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (5 tools listed)</span></td>
 </tr>
 <tr>
-<td><b>Chain Society #162</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26390">#26390</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/162/mcp</code></td>
+<td><b>local-commerce-mcp-agent</b><br><span class="muted" style="font-size:.8rem">OKX Chain · <a href="https://8004scan.io/agents/196/16313">#16313</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://local-commerce-mcp-agent.mehmetakar.workers.dev</code></td>
+<td>pass · 3 tools · proto 2024-11-05</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (3 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>Ingravity EVM Security API</b><br><span class="muted" style="font-size:.8rem">Base · <a href="https://8004scan.io/agents/8453/1231683">#1231683</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://red-shape-1b3b.daviddelmoral79.workers.dev/mcp</code></td>
+<td>pass · 7 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (7 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>Aevum Agent</b><br><span class="muted" style="font-size:.8rem">BNB Chain · <a href="https://8004scan.io/agents/56/422139">#422139</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://app.aevumprotocol.io/mcp</code></td>
+<td>pass · 15 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (15 tools listed)</span></td>
+</tr>
+<tr>
+<td><b>Chain Society #42</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26667">#26667</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/42/mcp</code></td>
 <td>pass · 38 tools · proto 2025-06-18</td>
 <td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
 </tr>
 <tr>
-<td><b>Chain Society #178</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26389">#26389</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/178/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
+<td><b>TGENTIC auditor</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26666">#26666</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://www.tgentic.xyz/mcp</code></td>
+<td>pass · 3 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (3 tools listed)</span></td>
 </tr>
 <tr>
-<td><b>Chain Society #193</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26388">#26388</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/193/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
+<td><b>Qodnai Intelligence</b><br><span class="muted" style="font-size:.8rem">OKX Chain · <a href="https://8004scan.io/agents/196/16312">#16312</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://x402-paid-api.vercel.app/okx/chain/receipt/verify</code></td>
+<td>no clean handshake · initialize → HTTP 400</td>
+<td><span style="color:#fff;background:#57606a;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">unverifiable</span><br><span class="muted" style="font-size:.8rem">endpoint reachable but requires conditions we do not meet anonymously (initialize returned HTTP 400)</span></td>
 </tr>
 <tr>
-<td><b>Chain Society #240</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26387">#26387</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/240/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
+<td><b>Chain Explorer Tracker</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26664">#26664</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://zerolux.fun/mcp</code></td>
+<td>pass · 7 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (7 tools listed)</span></td>
 </tr>
 <tr>
-<td><b>Chain Society #418</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26386">#26386</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/418/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
+<td><b>Aurora · UnyKorn sales agent (sales-01)</b><br><span class="muted" style="font-size:.8rem">chain 101 · <a href="https://8004scan.io/agents/101/1539">#1539</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://twin.unykorn.org/mcp</code></td>
+<td>pass · 22 tools · proto 2025-06-18</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (22 tools listed)</span></td>
 </tr>
 <tr>
-<td><b>Chain Society #421</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26385">#26385</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/421/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #448</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26384">#26384</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/448/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #500</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26383">#26383</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/500/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #515</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26381">#26381</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/515/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #544</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26380">#26380</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/544/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #592</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26379">#26379</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/592/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #593</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26378">#26378</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/593/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #680</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26377">#26377</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/680/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #698</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26376">#26376</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/698/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #702</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26375">#26375</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/702/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #706</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26374">#26374</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/706/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #831</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26373">#26373</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/831/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #907</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26372">#26372</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/907/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #983</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26371">#26371</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/983/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #1004</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26370">#26370</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/1004/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #1107</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26369">#26369</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/1107/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #1029</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26363">#26363</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/1029/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #187</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26360">#26360</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/187/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #246</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26359">#26359</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/246/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #325</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26358">#26358</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/325/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
-</tr>
-<tr>
-<td><b>Chain Society #1041</b><br><span class="muted" style="font-size:.8rem">IOTA EVM · <a href="https://8004scan.io/agents/4663/26357">#26357</a></span></td>
-<td style="max-width:230px;overflow-wrap:anywhere"><code>https://launch.fomo4nft.com/api/agent/0x42411286529e1da56c7c8c7535737961b2e06955/1041/mcp</code></td>
-<td>pass · 38 tools · proto 2025-06-18</td>
-<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (38 tools listed)</span></td>
+<td><b>Arbitrage Bridge Filter</b><br><span class="muted" style="font-size:.8rem">OKX Chain · <a href="https://8004scan.io/agents/196/16310">#16310</a></span></td>
+<td style="max-width:230px;overflow-wrap:anywhere"><code>https://arbitrage-bridge-filter-agent.mehmetakar.workers.dev/mcp</code></td>
+<td>pass · 4 tools · proto 2024-11-05</td>
+<td><span style="color:#fff;background:#1a7f37;border-radius:6px;padding:.1rem .5rem;font-size:.78rem;white-space:nowrap">fully consistent</span><br><span class="muted" style="font-size:.8rem">registration declares this MCP endpoint; anonymous initialize and tools/list both succeeded (4 tools listed)</span></td>
 </tr>
 </table>
 <p class="muted">Verdict distribution:</p>
 <table>
 <tr><th>Verdict</th><th>Endpoints</th><th></th></tr>
-<tr><td>fully consistent</td><td>31</td><td><div class="bar"><i style="width:78%;background:#1a7f37"></i></div></td></tr>
-<tr><td>partially consistent</td><td>7</td><td><div class="bar"><i style="width:18%;background:#9a6700"></i></div></td></tr>
-<tr><td>missing data</td><td>1</td><td><div class="bar"><i style="width:3%;background:#8250df"></i></div></td></tr>
-<tr><td>unverifiable</td><td>1</td><td><div class="bar"><i style="width:3%;background:#57606a"></i></div></td></tr>
+<tr><td>fully consistent</td><td>24</td><td><div class="bar"><i style="width:60%;background:#1a7f37"></i></div></td></tr>
+<tr><td>unverifiable</td><td>14</td><td><div class="bar"><i style="width:35%;background:#57606a"></i></div></td></tr>
+<tr><td>partially consistent</td><td>2</td><td><div class="bar"><i style="width:5%;background:#9a6700"></i></div></td></tr>
 </table>
 
 <h2>Method</h2>
@@ -333,7 +332,7 @@ th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid #d8dee4;vertic
 <h2>Limitations (read this before quoting us)</h2>
 <ul>
 <li><b>Anonymous checks only.</b> 401 or 402 endpoints are unverifiable, not broken. HTTP 402 means x402 is working as designed.</li>
-<li><b>One point in time.</b> Probes ran 2026-11-23 17:56 to 2026-11-23 17:56 UTC on 2026-11-23.</li>
+<li><b>One point in time.</b> Probes ran 2026-11-30 19:00 to 2026-11-30 19:01 UTC on 2026-11-30.</li>
 <li><b>No behavior beyond the handshake.</b> No tool was invoked. Consistency means the declared endpoint speaks MCP and lists tools, nothing stronger.</li>
 <li><b>Index cache dependency.</b> Registration content for unreachable files rests on 8004scan's cache and is marked accordingly.</li>
 <li><b>Ownership not resolved.</b> We do not verify that the owner address controls the endpoint domain, so "fully consistent" does not mean "operator verified".</li>
@@ -345,7 +344,7 @@ th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid #d8dee4;vertic
 <p>This page is the v0 of a weekly loop: sample, verify, publish, diff an agent's declared self against its observed behavior over time. If you maintain an agent directory, a marketplace, or a workflow that consumes 8004 agents and pre-integration evidence would change a decision you make, we would like to hear from you — <a href="https://github.com/xka0085-byte/mcpreflight/issues">open an issue</a>.</p>
 
 <div class="foot">
-Produced by <a href="https://github.com/xka0085-byte/mcpreflight">mcpreflight</a> (Agent Trust Infrastructure) — read-only checks for MCP and x402 endpoints. MIT licensed, zero dependencies. Data sources: 8004scan explorer API, official MCP Registry via the Trust Directory. Collected 2026-11-23. Verdicts describe verification outcomes, not agent trustworthiness. Corrections welcome via issues.
+Produced by <a href="https://github.com/xka0085-byte/mcpreflight">mcpreflight</a> (Agent Trust Infrastructure) — read-only checks for MCP and x402 endpoints. MIT licensed, zero dependencies. Data sources: 8004scan explorer API, official MCP Registry via the Trust Directory. Collected 2026-11-30. Verdicts describe verification outcomes, not agent trustworthiness. Corrections welcome via issues.
 </div>
 </main>
 </body>
