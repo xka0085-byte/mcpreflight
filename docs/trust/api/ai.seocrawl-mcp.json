@@ -1,7 +1,7 @@
 {
   "reportVersion": 1,
   "generatedBy": "mcpreflight",
-  "scannedAt": "2026-11-23T10:24:31.601Z",
+  "scannedAt": "2026-11-30T11:12:37.587Z",
   "server": {
     "registryName": "ai.seocrawl/mcp",
     "title": "SEOcrawl AI",
@@ -10,22 +10,38 @@
   },
   "endpoint": "https://mcp.seocrawl.ai",
   "trust": {
-    "finalStatus": "AUTH_GATED",
-    "protocolVersion": null,
-    "serverInfo": null,
-    "toolCount": null,
+    "finalStatus": "PASS",
+    "protocolVersion": "2025-11-25",
+    "serverInfo": {
+      "name": "seocrawl-mcp",
+      "version": "1.0.0",
+      "description": "SEOcrawl MCP Server — SEO analytics, Google Search Console & GA4 reporting tools. When a tool response includes render_with in its metadata, you MUST call the specified render tool (render-scorecard / render-data-table / render-time-series-chart) with the returned data. Do not summarize or display raw data without rendering it first.",
+      "icons": [
+        {
+          "src": "https://seocrawl.ai/logo-seocrawl-spider-square.svg",
+          "mime_type": "image/svg+xml",
+          "sizes": [
+            "any"
+          ]
+        },
+        {
+          "src": "https://mcp.seocrawl.ai/favicon-96x96.png",
+          "mime_type": "image/png",
+          "sizes": [
+            "96x96"
+          ]
+        }
+      ],
+      "websiteUrl": "https://seocrawl.ai"
+    },
+    "toolCount": 108,
     "findings": [
       {
-        "code": "AUTH_GATE_VERIFIED",
+        "code": "STATIC_SCHEMA_CHECKS_PASSED",
         "severity": "INFO",
-        "message": "Endpoint requires authentication (401 with WWW-Authenticate Bearer); RFC 9728 resource metadata is live, confirming an OAuth authorization server"
+        "message": "108 tools passed deterministic schema checks"
       }
     ]
-  },
-  "authGate": {
-    "status": "gated",
-    "resourceMetadata": null,
-    "discovery": []
   },
   "verify": "npx @eidonze/mcpreflight schema https://mcp.seocrawl.ai"
 }

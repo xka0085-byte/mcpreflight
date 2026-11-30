@@ -1,7 +1,7 @@
 {
   "reportVersion": 1,
   "generatedBy": "mcpreflight",
-  "scannedAt": "2026-11-23T10:45:14.214Z",
+  "scannedAt": "2026-11-30T11:38:39.065Z",
   "server": {
     "registryName": "io.github.connormatthewdouglas/lantern-works-deals",
     "title": "Lantern Works GPU Prices: daily GPU rental price comparison",
@@ -15,35 +15,65 @@
     "serverInfo": {
       "name": "lantern-works-deals",
       "title": "Lantern Works GPU Prices (hosted)",
-      "version": "0.6.6",
-      "build": "bd053786f73842aa201099373734408e1c6337b2"
+      "version": "0.6.7",
+      "build": "8abb4cc009a42e3a325fc07ef6086fed32443db1"
     },
-    "toolCount": 17,
+    "toolCount": 19,
     "findings": [
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[0].gpu has no description"
+        "message": "tools[0].gpu_family has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[0].limit has no description"
+        "message": "tools[0].gpus_per_job has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[0].include_history has no description"
+        "message": "tools[0].job_hours has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[0].on_demand_only has no description"
+        "message": "tools[0].job_days has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[0].include_reserved has no description"
+        "message": "tools[0].work_units has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[0].throughput_units_per_gpu_hour has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[0].workload has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[0].allow_interruptible has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[0].min_vram_gb has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[0].runs_per_month has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[0].top_n has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -58,22 +88,27 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[0].min_usable_memory_gb has no description"
+        "message": "tools[0].gpu has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[0].gpus has no description"
+        "message": "tools[0].checkpoint_interval_hours has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[0].acceptable_restarts has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[0].cost_cap_usd has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
         "message": "tools[0].mode has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[1].since has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -88,12 +123,37 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[1].cursor has no description"
+        "message": "tools[1].include_history has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[1].kinds has no description"
+        "message": "tools[1].on_demand_only has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[1].include_reserved has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[1].max_data_age_hours has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[1].region has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[1].min_usable_memory_gb has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[1].gpus has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -103,12 +163,42 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[2].rate_id has no description"
+        "message": "tools[2].gpu has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[2].windows has no description"
+        "message": "tools[2].gpus has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[2].limit has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[2].on_demand_only has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[2].region has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[2].vendor has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[2].needed_until has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[2].needed_from has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -118,42 +208,27 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[3].scrape_pages has no description"
+        "message": "tools[3].since has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[3].scrape_pages_js has no description"
+        "message": "tools[3].gpu has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[3].proxy_gb has no description"
+        "message": "tools[3].limit has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[3].emails_sent has no description"
+        "message": "tools[3].cursor has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[3].search_queries has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[3].gpu_hours has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[3].gpu_model has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[3].exclude_manual_signup has no description"
+        "message": "tools[3].kinds has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -163,72 +238,12 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[4].description has no description"
+        "message": "tools[4].rate_id has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[4].workload has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].gpu_hours has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].gpu_model has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].model_size_b has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].scrape_pages has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].js_rendering has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].proxy_gb has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].search_queries has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].emails_sent has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].llm_api has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].monthly_budget_usd has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].exclude_manual_signup has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].max_data_age_hours has no description"
+        "message": "tools[4].windows has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -238,62 +253,12 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[5].gpu_family has no description"
+        "message": "tools[5].period has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[5].gpus_per_job has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[5].job_hours has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[5].work_units has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[5].throughput_units_per_gpu_hour has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[5].workload has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[5].allow_interruptible has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[5].min_vram_gb has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[5].runs_per_month has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[5].top_n has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[5].max_data_age_hours has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[5].region has no description"
+        "message": "tools[5].limit has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -303,12 +268,57 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
+        "message": "tools[5].vendor has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[5].direction has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
         "message": "tools[5].mode has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[6].receipt has no description"
+        "message": "tools[6].scrape_pages has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[6].scrape_pages_js has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[6].proxy_gb has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[6].emails_sent has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[6].search_queries has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[6].gpu_hours has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[6].gpu_model has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[6].exclude_manual_signup has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -318,37 +328,72 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[7].query has no description"
+        "message": "tools[7].description has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[7].category has no description"
+        "message": "tools[7].workload has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[7].offer_type has no description"
+        "message": "tools[7].gpu_hours has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[7].max_price has no description"
+        "message": "tools[7].gpu_model has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[7].tags has no description"
+        "message": "tools[7].model_size_b has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[7].limit has no description"
+        "message": "tools[7].scrape_pages has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[7].cursor has no description"
+        "message": "tools[7].js_rendering has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[7].proxy_gb has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[7].search_queries has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[7].emails_sent has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[7].llm_api has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[7].monthly_budget_usd has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[7].exclude_manual_signup has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[7].max_data_age_hours has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -358,7 +403,7 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[8].ids has no description"
+        "message": "tools[8].receipt has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -368,7 +413,37 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[9].id has no description"
+        "message": "tools[9].query has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[9].category has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[9].offer_type has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[9].max_price has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[9].tags has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[9].limit has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[9].cursor has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -378,62 +453,67 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[10].webhook_url has no description"
+        "message": "tools[10].ids has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[10].email has no description"
+        "message": "tools[10].mode has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[11].gpu has no description"
+        "message": "tools[11].id has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[11].max_hourly_usd has no description"
+        "message": "tools[11].mode has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[11].region has no description"
+        "message": "tools[12].webhook_url has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[11].vram_gb has no description"
+        "message": "tools[12].email has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[11].tiers has no description"
+        "message": "tools[13].gpu has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[11].in_stock has no description"
+        "message": "tools[13].max_hourly_usd has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[11].kinds has no description"
+        "message": "tools[13].region has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[11].api_key has no description"
+        "message": "tools[13].vram_gb has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[12].api_key has no description"
+        "message": "tools[13].tiers has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[13].watch_id has no description"
+        "message": "tools[13].in_stock has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[13].kinds has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -443,62 +523,77 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[14].rate_id has no description"
+        "message": "tools[14].api_key has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[14].gpu has no description"
+        "message": "tools[15].watch_id has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[14].vendor has no description"
+        "message": "tools[15].api_key has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[14].vram_gb has no description"
+        "message": "tools[16].rate_id has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[14].tiers has no description"
+        "message": "tools[16].gpu has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[14].threshold_usd has no description"
+        "message": "tools[16].vendor has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[14].direction has no description"
+        "message": "tools[16].vram_gb has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[14].alert_token has no description"
+        "message": "tools[16].tiers has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[15].alert_token has no description"
+        "message": "tools[16].threshold_usd has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[15].renew has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[16].alert_id has no description"
+        "message": "tools[16].direction has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
         "message": "tools[16].alert_token has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[17].alert_token has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[17].renew has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[18].alert_id has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[18].alert_token has no description"
       }
     ]
   },

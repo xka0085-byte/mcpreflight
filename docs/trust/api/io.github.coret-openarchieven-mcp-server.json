@@ -1,7 +1,7 @@
 {
   "reportVersion": 1,
   "generatedBy": "mcpreflight",
-  "scannedAt": "2026-11-23T10:45:15.746Z",
+  "scannedAt": "2026-11-30T11:38:41.807Z",
   "server": {
     "registryName": "io.github.coret/openarchieven-mcp-server",
     "title": "Open Archives",
@@ -14,9 +14,28 @@
     "protocolVersion": "2025-06-18",
     "serverInfo": {
       "name": "openarchieven",
-      "version": "1.1.1"
+      "title": "Open Archieven",
+      "version": "2.1.0",
+      "description": "Genealogical records (births, marriages, deaths, population registers and more) and full-text page transcriptions from Dutch and Belgian archives, via the Open Archives API.",
+      "websiteUrl": "https://www.openarchieven.nl/",
+      "icons": [
+        {
+          "src": "https://www.openarchieven.nl/img/logo.svg",
+          "mimeType": "image/svg+xml",
+          "sizes": [
+            "any"
+          ]
+        },
+        {
+          "src": "https://www.openarchieven.nl/assets/img/apple-touch-icon.png",
+          "mimeType": "image/png",
+          "sizes": [
+            "180x180"
+          ]
+        }
+      ]
     },
-    "toolCount": 22,
+    "toolCount": 21,
     "findings": [
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -261,7 +280,12 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[13].eventyear has no description"
+        "message": "tools[13].eventyearstart has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[13].eventyearend has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -271,17 +295,47 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
+        "message": "tools[13].lang has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[14].group_by has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[14].archive_code has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[14].sourcetype has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[14].eventtype has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
         "message": "tools[14].eventplace has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[14].eventyearstart has no description"
+        "message": "tools[14].year_start has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[14].eventyearend has no description"
+        "message": "tools[14].year_end has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[14].min_count has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -291,57 +345,27 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
+        "message": "tools[14].sort has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
         "message": "tools[14].lang has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[15].group_by has no description"
+        "message": "tools[15].date has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[15].archive_code has no description"
+        "message": "tools[15].longitude has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[15].sourcetype has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[15].eventtype has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[15].eventplace has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[15].year_start has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[15].year_end has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[15].min_count has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[15].number_show has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[15].sort has no description"
+        "message": "tools[15].latitude has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -351,52 +375,72 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[16].date has no description"
+        "message": "tools[16].year has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[16].longitude has no description"
+        "message": "tools[16].place has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[16].latitude has no description"
+        "message": "tools[16].province has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[16].lang has no description"
+        "message": "tools[16].gg_uri has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[17].year has no description"
+        "message": "tools[16].richness has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[17].place has no description"
+        "message": "tools[17].q has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[17].province has no description"
+        "message": "tools[17].archive_code has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[17].gg_uri has no description"
+        "message": "tools[17].archive_number has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[17].richness has no description"
+        "message": "tools[17].inventory_number has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[18].q has no description"
+        "message": "tools[17].year_start has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[17].year_end has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[17].number_show has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[17].start has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[17].lang has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -411,57 +455,17 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[18].inventory_number has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[18].year_start has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[18].year_end has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[18].number_show has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[18].start has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
         "message": "tools[18].lang has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[19].archive_code has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[19].archive_number has no description"
+        "message": "tools[19].id has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
         "message": "tools[19].lang has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[20].id has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[20].lang has no description"
       }
     ]
   },

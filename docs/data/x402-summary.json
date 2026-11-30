@@ -2,8 +2,8 @@
  "dataset": "mcpreflight x402 census",
  "version": 1,
  "page": "https://xka0085-byte.github.io/mcpreflight/x402-mcp-payments-data.html",
- "generatedAt": "2026-11-23T11:06:55.809Z",
- "sweepDate": "2026-11-23",
+ "generatedAt": "2026-11-30T12:03:52.051Z",
+ "sweepDate": "2026-11-30",
  "definition": {
   "cohortRule": "registry entry whose title, description or URL matches /x402|http-402/i (case-insensitive); rule fixed 2026-10-15",
   "method": "read-only anonymous initialize + tools/list, plus inspection of the HTTP 402 payment document shape",
@@ -25,38 +25,39 @@
   "cohort": 1583,
   "registryEndpoints": 35327,
   "cohortSharePct": 4.5,
-  "passRatePct": 60.3,
-  "registryPassRatePct": 58.6,
-  "authGatedPct": 2.1,
-  "registryAuthGatedPct": 28.2,
-  "toolsPublished": 26357,
-  "endpointsPublishingTools": 955,
-  "sweepDate": "2026-11-23",
-  "checkedAt": "2026-11-23T11:04:14.948Z"
+  "passRatePct": 59.4,
+  "registryPassRatePct": 58.5,
+  "authGatedPct": 2.3,
+  "registryAuthGatedPct": 28,
+  "toolsPublished": 24033,
+  "endpointsPublishingTools": 941,
+  "sweepDate": "2026-11-30",
+  "checkedAt": "2026-11-30T12:01:23.459Z"
  },
  "statusDistribution": {
   "cohort": {
-   "PASS": 955,
-   "AUTH_GATED": 33,
-   "UNKNOWN": 590,
-   "FAIL": 5
+   "PASS": 940,
+   "AUTH_GATED": 36,
+   "UNKNOWN": 601,
+   "FAIL": 6
   },
   "registry": {
-   "PASS": 20684,
-   "AUTH_GATED": 9976,
-   "UNKNOWN": 4513,
-   "FAIL": 154
+   "PASS": 20660,
+   "AUTH_GATED": 9891,
+   "UNKNOWN": 4618,
+   "FAIL": 158
   }
  },
  "findingCodes": {
-  "PROPERTY_DESCRIPTION_MISSING": 17478,
-  "NO_RESPONSE": 590,
-  "STATIC_SCHEMA_CHECKS_PASSED": 548,
-  "AUTH_GATE_DETECTED": 22,
+  "PROPERTY_DESCRIPTION_MISSING": 16526,
+  "NO_RESPONSE": 601,
+  "STATIC_SCHEMA_CHECKS_PASSED": 546,
+  "AUTH_GATE_DETECTED": 25,
   "AUTH_GATE_VERIFIED": 11,
   "TOOL_DESCRIPTION_MISSING": 8,
+  "INPUT_SCHEMA_NOT_OBJECT": 6,
   "TOOLS_LIST_INVALID": 5,
-  "INITIALIZE_RESPONSE_INVALID": 4
+  "INITIALIZE_RESPONSE_INVALID": 3
  },
  "weeklySeries": [
   {
@@ -130,6 +131,15 @@
    "authGated": 33,
    "unknown": 590,
    "fail": 5
+  },
+  {
+   "date": "2026-11-30",
+   "cohort": 1583,
+   "pass": 940,
+   "passRate": 59.4,
+   "authGated": 36,
+   "unknown": 601,
+   "fail": 6
   }
  ],
  "driftSeries": [
@@ -206,6 +216,17 @@
    "validChallenges": 354,
    "withValid": 131,
    "drifted": 72
+  },
+  {
+   "date": "2026-11-30",
+   "cohort": 1583,
+   "discoverable": 270,
+   "resources": 2117,
+   "real402": 225,
+   "probed": 756,
+   "validChallenges": 364,
+   "withValid": 134,
+   "drifted": 58
   }
  ],
  "comparability": {
@@ -217,6 +238,6 @@
   "cohort": "data/x402-cohort-latest.csv",
   "history": "data/x402-history.csv"
  },
- "citation": "mcpreflight, \"x402 payments in the MCP Registry: a 1,583-endpoint census\", 2026-11-23, https://xka0085-byte.github.io/mcpreflight/x402-mcp-payments-data.html",
+ "citation": "mcpreflight, \"x402 payments in the MCP Registry: a 1,583-endpoint census\", 2026-11-30, https://xka0085-byte.github.io/mcpreflight/x402-mcp-payments-data.html",
  "license": "MIT"
 }

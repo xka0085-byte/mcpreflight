@@ -1,7 +1,7 @@
 {
   "reportVersion": 1,
   "generatedBy": "mcpreflight",
-  "scannedAt": "2026-11-23T10:45:07.373Z",
+  "scannedAt": "2026-11-30T11:38:31.101Z",
   "server": {
     "registryName": "io.github.cirralink-stack/kevaremesh-gateway",
     "title": "KEVAREMESH AI Procurement Gateway",
@@ -10,113 +10,68 @@
   },
   "endpoint": "https://kevaremesh-web.vercel.app/api/x402/mcp",
   "trust": {
-    "finalStatus": "PASS",
+    "finalStatus": "FAIL",
     "protocolVersion": "2025-11-25",
     "serverInfo": {
       "name": "kevaremesh-agent-discovery",
       "version": "0.12.4"
     },
-    "toolCount": 16,
+    "toolCount": 31,
     "findings": [
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[0].source has no description"
+        "message": "tools[0].initial has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[0].limit has no description"
+        "message": "tools[0].steps has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[1].action has no description"
+        "message": "tools[0].result_program has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[1].jobs has no description"
+        "message": "tools[1].program has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[1].goal has no description"
+        "message": "tools[1].max_price_usdc has no description"
+      },
+      {
+        "code": "INPUT_SCHEMA_NOT_OBJECT",
+        "severity": "FAIL",
+        "message": "tools[4].inputSchema must declare type: object"
+      },
+      {
+        "code": "INPUT_SCHEMA_NOT_OBJECT",
+        "severity": "FAIL",
+        "message": "tools[5].inputSchema must declare type: object"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[2].kind has no description"
+        "message": "tools[6].examples has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[2].slug has no description"
+        "message": "tools[7].action has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[2].operation has no description"
+        "message": "tools[7].program has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[4].goal has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].capability has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].include_provider_candidates has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[4].limit has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[5].limit has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[6].capability has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[6].query has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[6].limit has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[7].requirements has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[7].max_total_upstream_usd has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[7].preference has no description"
-      },
-      {
-        "code": "PROPERTY_DESCRIPTION_MISSING",
-        "severity": "WARN",
-        "message": "tools[8].capability has no description"
+        "message": "tools[7].value has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
@@ -126,42 +81,197 @@
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[8].max_unit_price_usd has no description"
+        "message": "tools[8].value has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[9].slug has no description"
+        "message": "tools[9].source has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[10].slug has no description"
+        "message": "tools[10].reference_url has no description"
+      },
+      {
+        "code": "INPUT_SCHEMA_NOT_OBJECT",
+        "severity": "FAIL",
+        "message": "tools[11].inputSchema must declare type: object"
+      },
+      {
+        "code": "INPUT_SCHEMA_NOT_OBJECT",
+        "severity": "FAIL",
+        "message": "tools[12].inputSchema must declare type: object"
+      },
+      {
+        "code": "INPUT_SCHEMA_NOT_OBJECT",
+        "severity": "FAIL",
+        "message": "tools[13].inputSchema must declare type: object"
+      },
+      {
+        "code": "INPUT_SCHEMA_NOT_OBJECT",
+        "severity": "FAIL",
+        "message": "tools[14].inputSchema must declare type: object"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[11].receipt_id has no description"
+        "message": "tools[15].action has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[11].reconcile has no description"
+        "message": "tools[15].jobs has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[13].receipt_id has no description"
+        "message": "tools[15].goal has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[15].gateway_request_id has no description"
+        "message": "tools[16].kind has no description"
       },
       {
         "code": "PROPERTY_DESCRIPTION_MISSING",
         "severity": "WARN",
-        "message": "tools[15].finalize_token has no description"
+        "message": "tools[16].slug has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[16].operation has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[18].goal has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[18].capability has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[18].include_provider_candidates has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[18].limit has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[19].limit has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[20].capability has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[20].query has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[20].limit has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[21].requirements has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[21].max_total_upstream_usd has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[21].preference has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[22].resource_url has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[22].http_method has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[22].capability has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[22].goal has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[22].max_unit_price_usd has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[23].capability has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[23].goal has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[23].max_unit_price_usd has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[24].slug has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[25].slug has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[26].receipt_id has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[26].reconcile has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[28].receipt_id has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[30].gateway_request_id has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[30].finalize_token has no description"
       }
     ]
   },

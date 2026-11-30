@@ -1,7 +1,7 @@
 {
   "reportVersion": 1,
   "generatedBy": "mcpreflight",
-  "scannedAt": "2026-11-23T10:32:03.603Z",
+  "scannedAt": "2026-11-30T11:21:58.476Z",
   "server": {
     "registryName": "com.importsfromchina/ifc-india-import-duty",
     "title": "IFC India Import Duty & Landed Cost",
@@ -10,15 +10,24 @@
   },
   "endpoint": "https://importsfromchina.com/mcp",
   "trust": {
-    "finalStatus": "UNKNOWN",
-    "protocolVersion": null,
-    "serverInfo": null,
-    "toolCount": null,
+    "finalStatus": "PASS",
+    "protocolVersion": "2025-06-18",
+    "serverInfo": {
+      "name": "ifc-india-import-duty",
+      "title": "IFC India Import Duty & Landed Cost",
+      "version": "1.1.0"
+    },
+    "toolCount": 6,
     "findings": [
       {
-        "severity": "UNKNOWN",
-        "code": "NO_RESPONSE",
-        "message": "Endpoint did not complete MCP initialize + tools/list within timeout"
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[2].currency has no description"
+      },
+      {
+        "code": "PROPERTY_DESCRIPTION_MISSING",
+        "severity": "WARN",
+        "message": "tools[2].mode has no description"
       }
     ]
   },

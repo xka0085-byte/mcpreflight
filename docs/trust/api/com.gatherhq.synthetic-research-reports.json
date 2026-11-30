@@ -1,7 +1,7 @@
 {
   "reportVersion": 1,
   "generatedBy": "mcpreflight",
-  "scannedAt": "2026-11-23T10:30:58.733Z",
+  "scannedAt": "2026-11-30T11:20:51.515Z",
   "server": {
     "registryName": "com.gatherhq.synthetic/research-reports",
     "title": "GatherHQ",
@@ -10,22 +10,32 @@
   },
   "endpoint": "https://synthetic.gatherhq.com/api/v1/mcp",
   "trust": {
-    "finalStatus": "AUTH_GATED",
-    "protocolVersion": null,
-    "serverInfo": null,
-    "toolCount": null,
+    "finalStatus": "PASS",
+    "protocolVersion": "2025-06-18",
+    "serverInfo": {
+      "name": "gather-reports",
+      "title": "GatherHQ",
+      "version": "1.3.0",
+      "description": "Turn a business question into a customer research report from simulated interviews with your target audience.",
+      "websiteUrl": "https://synthetic.gatherhq.com/docs/reports-mcp",
+      "icons": [
+        {
+          "src": "https://www.gatherhq.com/favicon-512x512.png",
+          "mimeType": "image/png",
+          "sizes": [
+            "512x512"
+          ]
+        }
+      ]
+    },
+    "toolCount": 27,
     "findings": [
       {
-        "code": "AUTH_GATE_VERIFIED",
+        "code": "STATIC_SCHEMA_CHECKS_PASSED",
         "severity": "INFO",
-        "message": "Endpoint requires authentication (401 with WWW-Authenticate Bearer); RFC 9728 resource metadata is live, confirming an OAuth authorization server"
+        "message": "27 tools passed deterministic schema checks"
       }
     ]
-  },
-  "authGate": {
-    "status": "gated",
-    "resourceMetadata": null,
-    "discovery": []
   },
   "verify": "npx @eidonze/mcpreflight schema https://synthetic.gatherhq.com/api/v1/mcp"
 }

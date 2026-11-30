@@ -1,7 +1,7 @@
 {
   "reportVersion": 1,
   "generatedBy": "mcpreflight",
-  "scannedAt": "2026-11-23T11:03:41.153Z",
+  "scannedAt": "2026-11-30T12:00:45.090Z",
   "server": {
     "registryName": "uk.co.teas/shop",
     "title": "teas.co.uk",
@@ -10,22 +10,31 @@
   },
   "endpoint": "https://teas.co.uk/mcp",
   "trust": {
-    "finalStatus": "AUTH_GATED",
-    "protocolVersion": null,
-    "serverInfo": null,
-    "toolCount": null,
+    "finalStatus": "PASS",
+    "protocolVersion": "2025-06-18",
+    "serverInfo": {
+      "name": "teas-co-uk",
+      "title": "teas.co.uk",
+      "version": "1.1.0",
+      "websiteUrl": "https://teas.co.uk/ai/",
+      "icons": [
+        {
+          "src": "https://teas.co.uk/ai/logo.png",
+          "mimeType": "image/png",
+          "sizes": [
+            "512x512"
+          ]
+        }
+      ]
+    },
+    "toolCount": 4,
     "findings": [
       {
-        "code": "AUTH_GATE_DETECTED",
+        "code": "STATIC_SCHEMA_CHECKS_PASSED",
         "severity": "INFO",
-        "message": "Endpoint requires authentication (401/403 with WWW-Authenticate Bearer) on anonymous initialize"
+        "message": "4 tools passed deterministic schema checks"
       }
     ]
-  },
-  "authGate": {
-    "status": "gated",
-    "resourceMetadata": null,
-    "discovery": []
   },
   "verify": "npx @eidonze/mcpreflight schema https://teas.co.uk/mcp"
 }
