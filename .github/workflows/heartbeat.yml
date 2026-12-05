@@ -1,14 +1,13 @@
 name: heartbeat
 
-# 每日一次自检：问每个 workflow "你上次成功是什么时候"，超期的当场补跑，
+# 自检：问每个 workflow "你上次成功是什么时候"，超期的当场补跑（2026-12-04 起不再定时，改为手动触发），
 # 仍然红的开 Issue。存在的理由见 docs/ops.html 与 scripts/heartbeat.mjs 顶部。
 #
 # 注意 actions: write —— 默认的 GITHUB_TOKEN 没有 dispatch 别人的权限，
 # 少了这一行，自愈会静默变成"只报警不修"。
 
 on:
-  schedule:
-    - cron: '0 3 * * *'
+  # schedule(定时)已停用 2026-12-04：项目转归档，仅保留手动/事件触发
   workflow_dispatch:
 
 permissions:
