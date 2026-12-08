@@ -3,12 +3,11 @@
 name: CodeQL
 
 on:
+  # schedule(定时)已停用 2026-12-07：项目转归档，仅保留手动/事件触发
   push:
     branches: [main]
   pull_request:
     branches: [main]
-  schedule:
-    - cron: '23 4 * * 1'
 
 jobs:
   analyze:

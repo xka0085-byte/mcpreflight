@@ -2,10 +2,9 @@
 name: Scorecard
 
 on:
+  # schedule(定时)已停用 2026-12-07：项目转归档，仅保留手动/事件触发
   push:
     branches: [main]
-  schedule:
-    - cron: '40 5 * * 1'
 
 jobs:
   analysis:
